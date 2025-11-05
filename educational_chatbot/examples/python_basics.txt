@@ -1,0 +1,49 @@
+## Variables in Python
+
+Variables are containers for storing data values. In Python, you don't need to declare variable types explicitly. Python is dynamically typed, which means the type is determined at runtime based on the value assigned.
+
+Example: You can create a variable by simply assigning a value: x = 5, name = "John", is_student = True
+
+Example: Variables can change type after being set: x = 5 (integer), then x = "Hello" (now it's a string)
+
+## Data Types
+
+Python has several built-in data types including integers (whole numbers), floats (decimal numbers), strings (text), booleans (True/False), lists (ordered collections), tuples (immutable ordered collections), and dictionaries (key-value pairs).
+
+Example: Integer: age = 25
+
+Example: Float: price = 19.99
+
+Example: String: name = "Alice"
+
+Example: Boolean: is_active = True
+
+Example: List: colors = ["red", "green", "blue"]
+
+## Functions
+
+Functions are reusable blocks of code that perform a specific task. They help organize code and avoid repetition. Functions are defined using the 'def' keyword, followed by the function name and parentheses.
+
+Example: def greet(name): return f"Hello, {name}!"
+
+Example: def add_numbers(a, b): return a + b
+
+Example: You can call a function like this: result = add_numbers(5, 3)
+
+## Conditional Statements
+
+Conditional statements allow you to execute different code blocks based on certain conditions. The main conditional statements in Python are if, elif (else if), and else. They use indentation to define code blocks.
+
+Example: if age >= 18: print("Adult") else: print("Minor")
+
+Example: if score >= 90: grade = "A" elif score >= 80: grade = "B" else: grade = "C"
+
+## Loops
+
+Loops allow you to repeat code multiple times. Python has two main types of loops: 'for' loops (iterate over a sequence) and 'while' loops (repeat while a condition is true).
+
+Example: for i in range(5): print(i) # Prints 0, 1, 2, 3, 4
+
+Example: count = 0 while count < 5: print(count) count += 1
+
+Example: for color in ["red", "green", "blue"]: print(color)
